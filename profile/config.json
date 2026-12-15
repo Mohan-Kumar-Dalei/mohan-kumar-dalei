@@ -1,0 +1,81 @@
+{
+  "username": "Mohan-Kumar-Dalei",
+  "name": "MOHAN",
+  "role": "Full stack developer who builds AI companions and animated UI",
+  "location": "Bhubaneswar, Odisha, India",
+  "photo": "avatar.png",
+  "crop": { "x": 0.14, "y": 0.08, "size": 0.7 },
+  "about": [
+    { "text": "building Sara, a voice and vision AI companion for Windows", "repo": "sarha-ai-assistant", "date": "2026-12" },
+    { "text": "shipping TeamDesk, an HR app for leave, time and attendance", "repo": "leave-tracker-frontend", "date": "2026-12" },
+    { "text": "moved my portfolio to mohankumardalei.site", "date": "2026-11" },
+    { "text": "made a website for Team Samarpita, social workers in Odisha", "date": "2026-10" },
+    { "text": "built AI Exam Coach: one PDF in, a full study plan out", "date": "2026-09" },
+    { "text": "started ApexUI, a free animated component library for React", "date": "2025-07" },
+    { "text": "init: joined GitHub and pushed my first portfolio", "date": "2024-08" }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Python", "icon": "python" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Electron", "icon": "electron" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "GSAP", "icon": "gsap" },
+    { "name": "Framer Motion", "icon": "framer" },
+    { "name": "Three.js", "icon": "threedotjs" },
+    { "name": "Gemini", "icon": "googlegemini" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Postman", "icon": "postman" }
+  ],
+  "projects": [
+    {
+      "name": "Sara",
+      "url": "https://github.com/Mohan-Kumar-Dalei/sarha-ai-assistant",
+      "description": "A Windows AI companion that talks with you, sees you and works on your PC.",
+      "language": "JavaScript",
+      "tags": ["electron", "gemini", "python"]
+    },
+    {
+      "name": "ApexUI",
+      "url": "https://github.com/Mohan-Kumar-Dalei/ApexUI",
+      "description": "Free animated React components. Copy and paste, or install with one command.",
+      "language": "JavaScript",
+      "tags": ["react", "gsap", "three.js"]
+    },
+    {
+      "name": "TeamDesk",
+      "url": "https://github.com/Mohan-Kumar-Dalei/leave-tracker-frontend",
+      "description": "One desk for a whole team: leave, daily work, time logs, attendance and approvals.",
+      "language": "JavaScript",
+      "tags": ["react", "express", "mongodb"]
+    },
+    {
+      "name": "AI Exam Coach",
+      "url": "https://github.com/Mohan-Kumar-Dalei/Gov-Exam-Prepare",
+      "description": "Turns one exam notification PDF into lessons, quizzes, mock tests and a 60-day roadmap.",
+      "language": "JavaScript",
+      "tags": ["mern", "gemini"]
+    }
+  ],
+  "links": [
+    { "name": "Portfolio", "icon": "globe", "url": "https://mohankumardalei.site" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/mohan-kumar-dalei" },
+    { "name": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/ll_b._.i._.c._.k._.y_ll" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/Mohan-Kumar-Dalei?tab=repositories" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "tile": "#F6E8E1",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "tile": "#1E0F11",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
