@@ -563,7 +563,11 @@ for (const item of cards) {
 }
 
 const picture = (item) => {
-  const src = (th) => `profile/cards/${item.file}-${th}.svg`;
+  // The ?v= part changes with the card, so browsers never keep showing an old copy.
+  const src = (th) => {
+    const path = `cards/${item.file}-${th}.svg`;
+    return `profile/${path}?v=${createHash('sha1').update(read(path)).digest('hex').slice(0, 8)}`;
+  };
   const img = `<picture><source media="(prefers-color-scheme: dark)" srcset="${src('dark')}"><img src="${src('light')}" width="${item.width}" alt="${esc(item.alt)}"></picture>`;
   return item.url ? `<a href="${esc(item.url)}">${img}</a>` : img;
 };
