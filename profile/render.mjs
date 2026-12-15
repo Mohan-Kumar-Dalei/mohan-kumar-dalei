@@ -377,9 +377,8 @@ const stats = ({ c, text, title, sample }) => {
 
 const languages = ({ c, text, title, sample }) => {
   // Largest remainder rounding, so the squares always add up to exactly 100.
-  const counted = Object.entries(data.languages).filter(([name]) => !config.hideLanguages?.includes(name));
-  const total = counted.reduce((n, [, bytes]) => n + bytes, 0) || 1;
-  const list = counted.map(([name, bytes]) => ({ name, exact: (bytes / total) * 100 }));
+  const total = Object.values(data.languages).reduce((a, b) => a + b, 0) || 1;
+  const list = Object.entries(data.languages).map(([name, bytes]) => ({ name, exact: (bytes / total) * 100 }));
   list.forEach((l) => (l.share = Math.floor(l.exact)));
   let left = 100 - list.reduce((n, l) => n + l.share, 0);
   for (const l of [...list].sort((a, b) => b.exact - b.share - (a.exact - a.share))) if (left-- > 0) l.share++;
