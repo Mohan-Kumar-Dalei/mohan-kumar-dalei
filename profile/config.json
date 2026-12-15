@@ -32,6 +32,7 @@
     { "name": "Git", "icon": "git" },
     { "name": "Postman", "icon": "postman" }
   ],
+  "hideLanguages": ["Python"],
   "projects": [
     {
       "name": "Sara",
