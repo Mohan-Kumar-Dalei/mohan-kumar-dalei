@@ -20,8 +20,8 @@
     { "name": "Node.js", "icon": "nodedotjs" },
     { "name": "Express", "icon": "express" },
     { "name": "MongoDB", "icon": "mongodb" },
-    { "name": "Python", "icon": "python" },
-    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Zod", "icon": "zod" },
+    { "name": "TanStack", "icon": "tanstack" },
     { "name": "Electron", "icon": "electron" },
     { "name": "Tailwind CSS", "icon": "tailwindcss" },
     { "name": "GSAP", "icon": "gsap" },
@@ -38,7 +38,7 @@
       "url": "https://github.com/Mohan-Kumar-Dalei/sarha-ai-assistant",
       "description": "A Windows AI companion that talks with you, sees you and works on your PC.",
       "language": "JavaScript",
-      "tags": ["electron", "gemini", "python"]
+      "tags": ["electron", "gemini", "react"]
     },
     {
       "name": "ApexUI",
@@ -70,12 +70,12 @@
   ],
   "colors": {
     "light": {
-      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "tile": "#F6E8E1",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+      "card": "#F2FAF4", "border": "#CBE3D3", "text": "#07170D", "muted": "#52705D", "tile": "#E4F3E9",
+      "squares": ["#DCEBE1", "#B2E6C2", "#5FCB86", "#12924A", "#0A5A2E"]
     },
     "dark": {
-      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "tile": "#1E0F11",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      "card": "#08110C", "border": "#1A2E22", "text": "#EEFBF2", "muted": "#86A392", "tile": "#0E1B14",
+      "squares": ["#12211A", "#0B4A2B", "#0F7A3D", "#1FB955", "#62F08F"]
     }
   }
 }

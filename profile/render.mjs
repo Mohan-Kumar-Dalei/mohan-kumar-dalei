@@ -388,7 +388,9 @@ const languages = ({ c, text, title, sample }) => {
     shown = [...shown.slice(0, 5), { name: 'Other', share: rest }];
   }
   const q = c.squares;
-  const shades = theme(c) === 'dark' ? [q[3], '#FFB4AC', '#8A5A55', q[4], '#FBF3EC', q[2]] : [q[3], '#5C070A', '#B98F88', q[2], '#1E0B0C', q[4]];
+  const shades = theme(c) === 'dark'
+    ? [q[3], mix(q[4], '#FFFFFF', 0.6), mix(c.muted, c.card, 0.35), q[4], c.text, q[2]]
+    : [q[3], mix(q[4], '#000000', 0.45), mix(c.muted, c.card, 0.45), q[2], c.text, q[4]];
 
   let out = title('languages', '1 square = 1%', 32) + sample();
   const order = shown.flatMap((l, i) => Array(l.share).fill(i));
